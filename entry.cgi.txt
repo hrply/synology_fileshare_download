@@ -1,0 +1,8 @@
+#Sharing_url:
+URL:https://XXXXX:35000/sharing/BXXXXXX3
+#Password:
+Password:0XXXXXn
+#Response:
+```
+{"data":{"files":[{"additional":{"mount_point_type":"","owner":{"gid":1001,"group":"","uid":1029,"user":"data_release"},"perm":{"acl":{"append":true,"del":true,"exec":true,"read":true,"write":true},"is_acl_mode":false,"posix":755},"size":84,"time":{"atime":1770314030,"crtime":1769763458,"ctime":1769763459,"mtime":1769763458},"type":""},"isdir":true,"name":"MD5校验工具","path":"/F002/XXXX/MD5校验工具"},{"additional":{"mount_point_type":"","owner":{"gid":1001,"group":"","uid":1029,"user":"data_release"},"perm":{"acl":{"append":true,"del":true,"exec":true,"read":true,"write":true},"is_acl_mode":false,"posix":755},"size":28,"time":{"atime":1770314030,"crtime":1769763454,"ctime":1769763458,"mtime":1769763457},"type":""},"isdir":true,"name":"Quantity","path":"/F002/XXXX/Quantity"},{"additional":{"mount_point_type":"","owner":{"gid":1001,"group":"","uid":1029,"user":"data_release"},"perm":{"acl":{"append":true,"del":true,"exec":true,"read":true,"write":true},"is_acl_mode":false,"posix":755},"size":28,"time":{"atime":1770314030,"crtime":1769762374,"ctime":1769763458,"mtime":1769763043},"type":""},"isdir":true,"name":"Rawdata","path":"/F002/XXXX/Rawdata"},{"additional":{"mount_point_type":"","owner":{"gid":1001,"group":"","uid":1029,"user":"data_release"},"perm":{"acl":{"append":true,"del":true,"exec":true,"read":true,"write":true},"is_acl_mode":false,"posix":755},"size":1283,"time":{"atime":1772016141,"crtime":1769762373,"ctime":1769763458,"mtime":1769762373},"type":"TXT"},"isdir":false,"name":"MD5.txt","path":"/F002/XXXX/MD5.txt"}],"offset":0,"total":4},"success":true}
+```
